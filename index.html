@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roots International School & Colleges</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- PRELOADER -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <svg class="preloader-logo" viewBox="0 0 60 60" fill="none">
+        <circle cx="30" cy="30" r="28" stroke="#C9A84C" stroke-width="2"/>
+        <path d="M18 42 L18 18 L30 18 Q40 18 40 27 Q40 33 32 35 L42 42" stroke="#C9A84C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </svg>
+      <div class="preloader-text">Roots International</div>
+      <div class="preloader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-brand">
+      <svg class="nav-emblem" viewBox="0 0 40 40" fill="none">
+        <circle cx="20" cy="20" r="19" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M11 28 L11 12 L20 12 Q28 12 28 19 Q28 23 22 24.5 L30 28" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </svg>
+      <span>Roots<em>International</em></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#programs" class="nav-link">Programs</a></li>
+      <li><a href="#campus" class="nav-link">Campus</a></li>
+      <li><a href="#achievements" class="nav-link">Achievements</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Apply Now</a>
+    <button class="nav-burger" id="navBurger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-orb hero-orb--1"></div>
+      <div class="hero-orb hero-orb--2"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-eyebrow" data-reveal>
+        <span class="dot"></span> Est. 1988 · Islamabad & Rawalpindi
+      </div>
+      <h1 class="hero-headline" data-reveal>
+        Where Roots<br/>
+        <span class="hero-headline--accent">Grow Wings</span>
+      </h1>
+      <p class="hero-sub" data-reveal>
+        Nurturing intellect, character, and ambition across campuses in Pakistan. 
+        From nursery to A-levels — a legacy of academic excellence.
+      </p>
+      <div class="hero-actions" data-reveal>
+        <a href="#programs" class="btn btn--primary">
+          <span>Explore Programs</span>
+          <svg viewBox="0 0 20 20" fill="none"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </a>
+        <a href="#about" class="btn btn--ghost">Our Story</a>
+      </div>
+      <div class="hero-stats" data-reveal>
+        <div class="stat">
+          <strong class="count" data-count="35">0</strong><sup>+</sup>
+          <span>Years of Excellence</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong class="count" data-count="25000">0</strong><sup>+</sup>
+          <span>Alumni Worldwide</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong class="count" data-count="30">0</strong><sup>+</sup>
+          <span>Campuses</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"><span></span></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>Academic Excellence</span><span class="sep">✦</span>
+      <span>Character Building</span><span class="sep">✦</span>
+      <span>Cambridge Curriculum</span><span class="sep">✦</span>
+      <span>Matric & Intermediate</span><span class="sep">✦</span>
+      <span>A-Levels & O-Levels</span><span class="sep">✦</span>
+      <span>Sports & Arts</span><span class="sep">✦</span>
+      <span>Academic Excellence</span><span class="sep">✦</span>
+      <span>Character Building</span><span class="sep">✦</span>
+      <span>Cambridge Curriculum</span><span class="sep">✦</span>
+      <span>Matric & Intermediate</span><span class="sep">✦</span>
+      <span>A-Levels & O-Levels</span><span class="sep">✦</span>
+      <span>Sports & Arts</span><span class="sep">✦</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-img-frame">
+            <div class="about-img-inner">
+              <div class="about-pattern"></div>
+              <div class="about-badge">
+                <svg viewBox="0 0 60 60" fill="none">
+                  <path d="M30 5 L35 22 L53 22 L39 33 L44 50 L30 39 L16 50 L21 33 L7 22 L25 22Z" fill="#C9A84C" opacity="0.15" stroke="#C9A84C" stroke-width="1.5"/>
+                </svg>
+                <strong>Top</strong>
+                <span>Ranked</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-quote">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1zm12 0c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z" fill="#C9A84C" opacity="0.5"/></svg>
+            <p>Education is not the filling of a pail, but the lighting of a fire.</p>
+          </div>
+        </div>
+        <div class="about-text">
+          <div class="section-eyebrow" data-reveal>About Us</div>
+          <h2 class="section-title" data-reveal>Rooted in<br/>tradition. Rising<br/>with the future.</h2>
+          <p class="body-text" data-reveal>
+            Founded in 1988, Roots International Schools & Colleges is Pakistan's premier private education network. We provide world-class education through Cambridge, Matric, and Intermediate programs — cultivating leaders, thinkers, and innovators.
+          </p>
+          <p class="body-text" data-reveal>
+            With over 30 campuses across Pakistan and thousands of alumni in top universities worldwide, Roots is more than a school — it's a lifelong community of learners.
+          </p>
+          <div class="about-pillars" data-reveal>
+            <div class="pillar">
+              <div class="pillar-icon">🎓</div>
+              <h4>Academic Rigor</h4>
+              <p>Cambridge & Matric curriculum with outstanding board results.</p>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon">🌱</div>
+              <h4>Character First</h4>
+              <p>Values, ethics, and leadership woven into daily learning.</p>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon">🌍</div>
+              <h4>Global Outlook</h4>
+              <p>Preparing students for universities and careers worldwide.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMS -->
+  <section class="programs section" id="programs">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <div class="section-eyebrow">Programs</div>
+        <h2 class="section-title">Every stage of<br/>the journey, covered.</h2>
+      </div>
+      <div class="programs-grid">
+        <div class="program-card" data-reveal data-delay="0">
+          <div class="program-num">01</div>
+          <div class="program-icon">🌟</div>
+          <h3>Pre-School & Nursery</h3>
+          <p>Play-based learning that ignites curiosity and builds a love for discovery in the earliest years.</p>
+          <div class="program-age">Ages 2–5</div>
+          <a href="#contact" class="program-link">Learn more <span>→</span></a>
+        </div>
+        <div class="program-card" data-reveal data-delay="100">
+          <div class="program-num">02</div>
+          <div class="program-icon">📚</div>
+          <h3>Primary School</h3>
+          <p>Strong foundations in literacy, numeracy, science, and social skills through engaging, structured learning.</p>
+          <div class="program-age">Grades 1–8</div>
+          <a href="#contact" class="program-link">Learn more <span>→</span></a>
+        </div>
+        <div class="program-card program-card--featured" data-reveal data-delay="200">
+          <div class="program-num">03</div>
+          <div class="program-icon">⚡</div>
+          <h3>O-Levels / Matric</h3>
+          <p>Cambridge O-Level and Pakistan Matric curricula — both delivering exceptional board results year after year.</p>
+          <div class="program-age">Grades 9–10</div>
+          <a href="#contact" class="program-link">Learn more <span>→</span></a>
+        </div>
+        <div class="program-card" data-reveal data-delay="300">
+          <div class="program-num">04</div>
+          <div class="program-icon">🔭</div>
+          <h3>A-Levels / Intermediate</h3>
+          <p>Advanced academic programs in Pre-Medical, Pre-Engineering, Commerce, and Humanities streams.</p>
+          <div class="program-age">Grades 11–12</div>
+          <a href="#contact" class="program-link">Learn more <span>→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAMPUS LIFE -->
+  <section class="campus section" id="campus">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <div class="section-eyebrow">Campus Life</div>
+        <h2 class="section-title">Learning happens<br/>everywhere.</h2>
+      </div>
+      <div class="campus-features">
+        <div class="feature" data-reveal data-delay="0">
+          <div class="feature-icon-wrap">
+            <span class="feature-icon">🏟️</span>
+          </div>
+          <h4>Modern Facilities</h4>
+          <p>State-of-the-art labs, libraries, and sports grounds across all campuses.</p>
+        </div>
+        <div class="feature" data-reveal data-delay="80">
+          <div class="feature-icon-wrap">
+            <span class="feature-icon">🎨</span>
+          </div>
+          <h4>Arts & Culture</h4>
+          <p>Annual festivals, drama clubs, art exhibitions, and cultural programs.</p>
+        </div>
+        <div class="feature" data-reveal data-delay="160">
+          <div class="feature-icon-wrap">
+            <span class="feature-icon">⚽</span>
+          </div>
+          <h4>Sports Programs</h4>
+          <p>Inter-school competitions in cricket, football, basketball, athletics and more.</p>
+        </div>
+        <div class="feature" data-reveal data-delay="240">
+          <div class="feature-icon-wrap">
+            <span class="feature-icon">💻</span>
+          </div>
+          <h4>Tech & Innovation</h4>
+          <p>Dedicated computer labs, coding clubs, robotics, and STEM competitions.</p>
+        </div>
+        <div class="feature" data-reveal data-delay="320">
+          <div class="feature-icon-wrap">
+            <span class="feature-icon">🤝</span>
+          </div>
+          <h4>Community Service</h4>
+          <p>Social responsibility programs that develop compassion and civic leadership.</p>
+        </div>
+        <div class="feature" data-reveal data-delay="400">
+          <div class="feature-icon-wrap">
+            <span class="feature-icon">🏆</span>
+          </div>
+          <h4>Debate & MUN</h4>
+          <p>Public speaking, Model UN, and debate competitions at national level.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section class="achievements section" id="achievements">
+    <div class="achievements-bg"></div>
+    <div class="container">
+      <div class="section-header section-header--light" data-reveal>
+        <div class="section-eyebrow section-eyebrow--light">Achievements</div>
+        <h2 class="section-title section-title--light">Results that<br/>speak for themselves.</h2>
+      </div>
+      <div class="achievements-grid">
+        <div class="achievement-card" data-reveal>
+          <strong class="count" data-count="98">0</strong><sup>%</sup>
+          <p>Board Pass Rate</p>
+        </div>
+        <div class="achievement-card" data-reveal>
+          <strong class="count" data-count="500">0</strong><sup>+</sup>
+          <p>Top Positions Annually</p>
+        </div>
+        <div class="achievement-card" data-reveal>
+          <strong class="count" data-count="200">0</strong><sup>+</sup>
+          <p>Cambridge Top Students</p>
+        </div>
+        <div class="achievement-card" data-reveal>
+          <strong class="count" data-count="50">0</strong><sup>+</sup>
+          <p>International Awards</p>
+        </div>
+      </div>
+      <div class="testimonials" data-reveal>
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial">
+            <p>"Roots gave me the confidence and skills to earn a scholarship at a UK university. The teachers here don't just teach — they mentor."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">AK</div>
+              <div>
+                <strong>Ahmad Khan</strong>
+                <span>Alumni · University of Warwick</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial">
+            <p>"The Cambridge program at Roots is world-class. My children received an education that rivals international schools anywhere in the world."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">SR</div>
+              <div>
+                <strong>Sarah Rehman</strong>
+                <span>Parent · Islamabad Campus</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial">
+            <p>"I secured all A*s in my O-Levels. The faculty's dedication and the school's environment push you to give your absolute best."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">ZA</div>
+              <div>
+                <strong>Zainab Aziz</strong>
+                <span>Alumni · O-Level Batch 2023</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-dots" id="testimonialDots">
+          <button class="dot-btn active" data-index="0"></button>
+          <button class="dot-btn" data-index="1"></button>
+          <button class="dot-btn" data-index="2"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="section-eyebrow" data-reveal>Get in Touch</div>
+          <h2 class="section-title" data-reveal>Begin your<br/>journey with us.</h2>
+          <p class="body-text" data-reveal>
+            We'd love to hear from you. Whether you're enrolling, have questions, or want to visit — our admissions team is ready.
+          </p>
+          <div class="contact-details" data-reveal>
+            <div class="contact-item">
+              <span class="contact-icon">📍</span>
+              <div>
+                <strong>Head Office</strong>
+                <span>House 20, Street 59, F-7/4, Islamabad, Pakistan</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📞</span>
+              <div>
+                <strong>Admissions</strong>
+                <span>+92 51 111 000 111</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">✉️</span>
+              <div>
+                <strong>Email</strong>
+                <span>admissions@rootsinternational.edu.pk</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap" data-reveal>
+          <form class="contact-form" id="contactForm" novalidate>
+            <h3>Admissions Inquiry</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">First Name</label>
+                <input type="text" id="fname" name="fname" placeholder="Ali" required />
+                <span class="form-err">Required</span>
+              </div>
+              <div class="form-group">
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" name="lname" placeholder="Ahmed" required />
+                <span class="form-err">Required</span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="ali@email.com" required />
+              <span class="form-err">Valid email required</span>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+92 300 0000000" />
+            </div>
+            <div class="form-group">
+              <label for="program">Program of Interest</label>
+              <select id="program" name="program">
+                <option value="">Select a program</option>
+                <option>Pre-School & Nursery</option>
+                <option>Primary School (Grades 1–8)</option>
+                <option>O-Levels / Matric</option>
+                <option>A-Levels / Intermediate</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message (optional)</label>
+              <textarea id="message" name="message" rows="3" placeholder="Any questions or specific requirements..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">
+              <span>Submit Inquiry</span>
+              <svg viewBox="0 0 20 20" fill="none"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </button>
+            <div class="form-success" id="formSuccess">
+              <span>✅</span> Thank you! We'll be in touch within 24 hours.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-brand">
+            <svg class="nav-emblem" viewBox="0 0 40 40" fill="none">
+              <circle cx="20" cy="20" r="19" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M11 28 L11 12 L20 12 Q28 12 28 19 Q28 23 22 24.5 L30 28" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            </svg>
+            <span>Roots<em>International</em></span>
+          </a>
+          <p>Nurturing Pakistan's future leaders since 1988.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58 2.78 2.78 0 001.95 1.95C5.12 20 12 20 12 20s6.88 0 8.59-.47a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Programs</h5>
+          <ul>
+            <li><a href="#programs">Pre-School</a></li>
+            <li><a href="#programs">Primary School</a></li>
+            <li><a href="#programs">O-Levels / Matric</a></li>
+            <li><a href="#programs">A-Levels / Inter</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#campus">Campus Life</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#contact">Admissions</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Campuses</h5>
+          <ul>
+            <li><a href="#">F-7/4, Islamabad</a></li>
+            <li><a href="#">F-8, Islamabad</a></li>
+            <li><a href="#">Rawalpindi</a></li>
+            <li><a href="#">Bahria Town</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Roots International Schools & Colleges. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  
+    <script src="https://cdn.botpress.cloud/webchat/v3.6/inject.js"></script>
+<script src="https://files.bpcontent.cloud/2026/06/29/09/20260629094307-5K3OG75C.js" defer></script>
+    
+<script>
+  var vapiInstance = null;
+  const assistant = "b1cec660-f5c2-4c40-8da9-8f6fd8ba202c"; // Substitute with your assistant ID
+  const apiKey = "ad487ab1-a75c-4131-bffd-1449ea003992"; // Substitute with your Public key from Vapi Dashboard.
+  const buttonConfig = {}; // Modify this as required
+
+  (function (d, t) {
+    var g = document.createElement(t),
+      s = d.getElementsByTagName(t)[0];
+    g.src =
+      "https://cdn.jsdelivr.net/gh/VapiAI/html-script-tag@latest/dist/assets/index.js";
+    g.defer = true;
+    g.async = true;
+    s.parentNode.insertBefore(g, s);
+
+    g.onload = function () {
+      vapiInstance = window.vapiSDK.run({
+        apiKey: apiKey, // mandatory
+        assistant: assistant, // mandatory
+        config: buttonConfig, // optional
+      });
+    };
+  })(document, "script");
+</script>
+
+</body>
+</html>
